@@ -1,0 +1,5 @@
+-- 02_procs.sql
+-- TODO: Paste **stored procedures** needed by your game here.
+-- Examples (adapt to your naming):
+--   LoginOrRegister, MovePlayer, UnlockDoor, PickupItem, UseItem, GetInventory, GetExits, GetStatus
+-- Make sure procedures return codes/messages that your Python client expects.

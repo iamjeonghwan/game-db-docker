@@ -1,0 +1,8 @@
+-- 05_seed_items.sql (optional)
+-- If your world seeds (10_*.sql) refer to item names, ensure the `items` table has these base rows first.
+-- Example (adjust table/column names):
+-- INSERT INTO items (name, description) VALUES
+--   ('Healing Potion','Restore some HP'),
+--   ('Energy Bar','Small energy boost'),
+--   ('Adrenaline Shot','Required to unlock Lab door'),
+--   ('Bandage','Stops bleeding / required for Guard Quarters');

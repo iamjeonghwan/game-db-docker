@@ -1,0 +1,29 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: mssql
+    ports:
+      - "${DB_PORT:-1433}:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_PID=Developer
+      - SA_PASSWORD=${SA_PASSWORD}
+    volumes:
+      - dbdata:/var/opt/mssql
+
+  db-init:
+    image: mcr.microsoft.com/mssql-tools
+    container_name: mssql-init
+    depends_on:
+      - db
+    volumes:
+      - ./init:/init:ro
+      - ./scripts:/scripts:ro
+    environment:
+      - SA_PASSWORD=${SA_PASSWORD}
+      - DB_NAME=${DB_NAME:-game_demo}
+      - DB_PORT=${DB_PORT:-1433}
+    entrypoint: ["/bin/bash", "/scripts/init-db.sh"]
+
+volumes:
+  dbdata:

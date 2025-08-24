@@ -1,0 +1,5 @@
+-- 01_schema.sql
+-- TODO: Paste **CREATE TABLE / INDEX / FK** scripts for your schema here.
+-- Recommended tables (adapt names/columns to your project):
+--   rooms, items, room_connections, room_items, players, player_items, action_log
+-- You can use Azure Data Studio: right-click an object -> Script as CREATE.
